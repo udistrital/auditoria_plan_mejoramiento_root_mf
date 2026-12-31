@@ -7,6 +7,7 @@ import {
 import "./assets/styles/index.css";
 
 import microfrontendLayout from "./microfrontend-layout.html";
+import { activarPaginaInicio } from "./pagina-inicio";
 
 let environment;
 
@@ -39,3 +40,4 @@ const layoutEngine = constructLayoutEngine({ routes, applications });
 applications.forEach(registerApplication);
 layoutEngine.activate();
 start();
+activarPaginaInicio();
